@@ -1,65 +1,253 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MoreThanFest — Privacy Policy</title>
-  <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
-    h1 { color: #1a1a2e; } h2 { color: #333; margin-top: 30px; }
-    a { color: #0066cc; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - MoreThanFest</title>
+<style>
+  :root {
+    --text: #1f2328;
+    --muted: #57606a;
+    --accent: #2563eb;
+    --bg: #ffffff;
+    --card: #f6f8fa;
+    --border: #d0d7de;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    color: var(--text);
+    background: var(--bg);
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.7rem;
+    line-height: 1.25;
+    margin: 0 0 4px;
+  }
+  h2 {
+    font-size: 1.2rem;
+    margin: 36px 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 {
+    font-size: 1.02rem;
+    margin: 22px 0 6px;
+  }
+  p, li { font-size: 1rem; }
+  a { color: var(--accent); word-break: break-word; }
+  .meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0 0 24px;
+  }
+  .note {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 18px 0;
+    font-size: 0.95rem;
+  }
+  .placeholder {
+    background: #fff3cd;
+    border-radius: 4px;
+    padding: 0 4px;
+    font-style: italic;
+  }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
 </head>
 <body>
-<h1>Privacy Policy — MoreThanFest</h1>
-<p><strong>Last updated:</strong> June 7, 2026</p>
-<p>This Privacy Policy describes how <strong>Low Pie</strong> ("we", "our") collects, uses, and shares information when you use the MoreThanFest mobile application ("App").</p>
+<div class="wrap">
 
-<h2>1. Information We Collect</h2>
-<p>MoreThanFest is a local idle game. We do <strong>not</strong> collect personally identifiable information (name, email, address, phone number).</p>
-<p>The following data may be collected automatically by our advertising partner:</p>
-<ul>
-  <li><strong>Advertising ID (GAID)</strong> — used by Google AdMob to serve relevant ads and measure ad performance</li>
-  <li><strong>Device information</strong> — device type, operating system version (collected by AdMob, not by us directly)</li>
-  <li><strong>IP Address</strong> — used for approximate location (country-level) for ad targeting</li>
-</ul>
-<p>All other game data (save files, progress, purchases) is stored <strong>locally on your device only</strong> and is never transmitted to our servers.</p>
+  <h1>Privacy Policy for MoreThanFest</h1>
+  <p class="meta">Last updated: <span>22 July 2026</span></p>
 
-<h2>2. How We Use Information</h2>
-<ul>
-  <li>To display relevant advertisements via Google AdMob (rewarded video ads)</li>
-  <li>To process in-app purchases via Google Play Billing</li>
-  <li>To measure ad performance and improve the app</li>
-</ul>
+  <p>
+    This Privacy Policy explains how the mobile game <strong>MoreThanFest</strong>
+    (package name <code>com.lowpie.morethanfest</code>, the "Game", "we", "us", or "our")
+    handles information when you install and play it. MoreThanFest is a single-player,
+    offline-capable festival management idle game developed by Low Pie.
+  </p>
+  <p>
+    We have designed the Game to be privacy-friendly. There is no login, no account,
+    and no user profile. We do not operate any server that stores your game data.
+    By installing and playing the Game, you agree to the practices described in this policy.
+  </p>
 
-<h2>3. Third-Party Services</h2>
-<h3>Google AdMob</h3>
-<p>We use Google AdMob to show optional rewarded video ads. AdMob may collect and use data in accordance with Google's Privacy Policy:</p>
-<p><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-<p>You can opt out of personalized ads at any time via your device's advertising settings (Settings → Google → Ads → Opt out of Ads Personalization).</p>
+  <h2>1. Information We Collect</h2>
 
-<h3>Google Play Billing</h3>
-<p>In-app purchases (Remove Ads) are processed by Google Play. We do not store or access your payment information. Purchase records are managed by Google.</p>
+  <h3>Data you provide to us</h3>
+  <p>
+    <strong>None.</strong> The Game does not ask you to create an account, sign in,
+    or submit any personal information such as your name, email address, or phone number.
+    All of your game progress (levels, currency, upgrades, settings, and similar) is stored
+    <strong>locally on your device</strong>, inside the app's WebView local storage. This data
+    never leaves your device and is not transmitted to or stored on any server owned by the developer.
+  </p>
 
-<h2>4. Data Retention</h2>
-<p>Game save data is stored locally on your device. You can delete it at any time by uninstalling the app. We do not retain any personal data on our servers.</p>
+  <h3>Data collected automatically by third parties</h3>
+  <p>
+    While the developer does not directly collect personal data, certain third-party services
+    integrated into the Game may automatically collect information to provide their functions.
+    These services and the data they may collect are:
+  </p>
+  <ul>
+    <li>
+      <strong>Google AdMob (Google Mobile Ads SDK)</strong> &mdash; used to show <strong>rewarded video ads</strong>
+      (optional, player-initiated) and <strong>interstitial ads</strong> (shown at a natural break after a
+      festival ends, at most once every 90 seconds, and never shown at all if you purchase Remove Ads).
+      AdMob may collect device identifiers, the advertising ID, approximate location derived from your
+      IP address, and app-interaction data in order to serve, personalize, and measure ads.
+    </li>
+    <li>
+      <strong>Google Play Billing</strong> &mdash; used to process in-app purchases. Google processes
+      the payment and may collect the data necessary to complete and protect the transaction. The developer
+      never receives or stores your card or payment details.
+    </li>
+    <li>
+      <strong>Google Play Services / local notifications</strong> &mdash; local notifications are scheduled
+      and shown entirely on your device. No data leaves your device for this feature.
+    </li>
+  </ul>
+  <p>
+    The Game does not integrate any analytics SDK, and the developer does not knowingly collect personal
+    data directly from you.
+  </p>
 
-<h2>5. Children's Privacy</h2>
-<p>MoreThanFest is rated "Everyone" and does not knowingly collect personal information from children under 13. The app contains advertising; parental guidance is recommended for young children.</p>
+  <h2>2. How Information Is Used</h2>
+  <p>The information described above is used only for the following purposes:</p>
+  <ul>
+    <li>To save and restore your game progress locally on your device.</li>
+    <li>To display rewarded video and interstitial advertisements through Google AdMob, and to allow
+        Google to serve, personalize, and measure those ads in accordance with Google's policies.</li>
+    <li>To process in-app purchases through Google Play Billing.</li>
+    <li>To schedule and display local notifications on your device.</li>
+  </ul>
+  <p>
+    The developer does not sell your personal information and does not use your data for any purpose
+    beyond operating the features above.
+  </p>
 
-<h2>6. Your Rights</h2>
-<p>Depending on your location, you may have rights to access, correct, or delete information collected about you by our advertising partners. To exercise these rights, please contact Google directly via their privacy settings or contact us at the email below.</p>
+  <h2>3. Third-Party Services</h2>
+  <p>
+    The Game relies on the following third-party services, which have their own privacy policies
+    governing how they handle data:
+  </p>
+  <ul>
+    <li>
+      <strong>Google (AdMob, Play Billing, Play Services)</strong> &mdash;
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>
+    </li>
+    <li>
+      <strong>How Google uses data and its advertising partners</strong> &mdash;
+      <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">https://support.google.com/admob/answer/6128543</a>
+    </li>
+  </ul>
+  <p>
+    We encourage you to review these policies to understand how Google processes data. We are not
+    responsible for the privacy practices of these third parties.
+  </p>
 
-<h2>7. Changes to This Policy</h2>
-<p>We may update this Privacy Policy from time to time. Changes will be posted at this URL with an updated date.</p>
+  <h2>4. In-App Purchases</h2>
+  <p>
+    The Game offers four optional in-app purchases: <strong>Remove Ads</strong> (&euro;1.99, removes all
+    advertising), <strong>2&times; Speed</strong> (&euro;2.99, permanent progress boost), <strong>Starter
+    Pack</strong> (&euro;1.99, one-time offer in the first 48 hours after install), and <strong>Cash
+    Pack</strong> (&euro;0.99, repeatable). All purchases are processed by <strong>Google Play Billing</strong>.
+    Payment is handled entirely by Google; the developer never receives or stores your payment card
+    details or other financial information. Your purchase history and refunds are managed through your
+    Google Play account in accordance with Google's terms. The Game is 100% playable without any purchase.
+  </p>
 
-<h2>8. Contact</h2>
-<p>If you have questions about this Privacy Policy, contact us at:</p>
-<p>Email: <a href="mailto:lukaspsota265@gmail.com">lukaspsota265@gmail.com</a><br>
-Company: Low Pie<br>
-Country: Slovakia</p>
+  <h2>5. Children's Privacy</h2>
+  <p>
+    MoreThanFest is suitable for general audiences. The developer does not knowingly collect personal
+    information from children under the age of 13 (or the equivalent minimum age in your jurisdiction).
+    The Game has no account system and does not request personal information from any user.
+  </p>
+  <p>
+    Advertisements within the Game are served by Google and are subject to Google's own policies,
+    including those concerning ads shown to children. If you believe a child has provided personal
+    information through the Game, please contact us using the details below so we can address it.
+  </p>
 
-<hr>
-<p><em>This privacy policy was last reviewed on June 7, 2026.</em></p>
+  <h2>6. Data Retention &amp; Deletion</h2>
+  <p>
+    Because all game data is stored only on your device, the developer does not retain any of your
+    game data and has no server-side copy to delete. You are fully in control of your local data:
+  </p>
+  <ul>
+    <li>You can erase all game progress at any time using the in-game <strong>Reset</strong> button.</li>
+    <li>Uninstalling the Game removes all of its locally stored data from your device.</li>
+  </ul>
+  <p>
+    Data collected by third parties (such as Google AdMob) is retained and deleted according to those
+    third parties' own privacy policies.
+  </p>
+
+  <h2>7. Your Rights</h2>
+  <p>
+    Depending on where you live, you may have rights under privacy laws such as the EU/UK General Data
+    Protection Regulation (GDPR) or the California Consumer Privacy Act (CCPA), including the right to
+    access, correct, or delete personal data, and the right to opt out of the sale of personal information.
+  </p>
+  <p>
+    Because the developer does not collect or store personal data, most requests relating to your game
+    data can be satisfied directly by you using the in-game Reset button or by uninstalling the Game.
+    For data processed by Google, please exercise your rights through Google using the policies linked above.
+  </p>
+  <p>
+    <strong>Opting out of personalized ads:</strong> You can limit or reset personalized advertising
+    on your device:
+  </p>
+  <ul>
+    <li>On Android, open <em>Settings &rarr; Google &rarr; Ads</em> and turn on
+        "Delete advertising ID" or "Opt out of Ads Personalization".</li>
+    <li>You may also be shown a consent prompt for ad personalization where required by law,
+        which you can manage at any time.</li>
+  </ul>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>
+    We may update this Privacy Policy from time to time, for example to reflect changes to the Game or
+    to legal requirements. When we make changes, we will update the "Last updated" date at the top of
+    this policy. Significant changes may also be communicated through the Game or its store listing.
+    We encourage you to review this policy periodically.
+  </p>
+
+  <h2>9. Contact</h2>
+  <p>
+    If you have any questions about this Privacy Policy or your data, please contact the developer:
+  </p>
+  <div class="note">
+    <strong>Low Pie</strong><br>
+    Email: <a href="mailto:lukaspsota265@gmail.com" class="placeholder">lukaspsota265@gmail.com</a>
+    <span class="placeholder">(developer to confirm)</span>
+  </div>
+
+  <footer>
+    This privacy policy applies to the MoreThanFest Android application
+    (<code>com.lowpie.morethanfest</code>).
+  </footer>
+
+</div>
 </body>
 </html>
